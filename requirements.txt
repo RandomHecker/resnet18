@@ -1,0 +1,9 @@
+torch
+torchvision
+timm>=1.0
+scikit-learn>=1.2
+Pillow
+PyYAML
+numpy
+tqdm
+PyQt5

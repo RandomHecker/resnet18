@@ -1,0 +1,6 @@
+group_id,group_kind,group_size,gt_instance_counts,gt_cluster_count,pred_cluster_count,gt_all_same,pred_all_same,group_decision_correct,adjusted_rand_index,pair_count,pair_accuracy,pair_precision,pair_recall,pair_specificity,pair_f1,tp,tn,fp,fn,same_mean,same_min,diff_mean,diff_max,uncertain_pairs,image_top1_accuracy,mean_top1_margin,threshold
+1,same,4,"{""spur_gear_001"": 4}",1,1,True,True,True,1.0,6,1.0,1.0,1.0,nan,1.0,6,0,0,0,0.8664043744405111,0.8180341720581055,nan,nan,0,1.0,0.5645664259791374,0.45538389682769775
+2,mixed,3,"{""spur_gear_002"": 1, ""spur_gear_005"": 2}",2,2,False,False,True,1.0,3,1.0,1.0,1.0,1.0,1.0,1,2,0,0,0.8746976852416992,0.8746976852416992,0.23785165697336197,0.26834094524383545,0,1.0,0.4789430300394694,0.45538389682769775
+3,mixed,3,"{""spur_gear_010"": 2, ""spur_gear_08"": 1}",2,2,False,False,True,1.0,3,1.0,1.0,1.0,1.0,1.0,1,2,0,0,0.5273139476776123,0.5273139476776123,-0.2194652482867241,-0.12657417356967926,0,1.0,0.2826690375804901,0.45538389682769775
+4,same,3,"{""spur_gear_07"": 3}",1,1,True,True,True,1.0,3,1.0,1.0,1.0,nan,1.0,3,0,0,0,0.7193551460901896,0.6361129879951477,nan,nan,0,0.0,0.1616880198319753,0.45538389682769775
+5,same,4,"{""spur_gear_09"": 4}",1,1,True,True,True,1.0,6,1.0,1.0,1.0,nan,1.0,6,0,0,0,0.7021205325921377,0.5605798363685608,nan,nan,0,1.0,0.2951173037290573,0.45538389682769775
